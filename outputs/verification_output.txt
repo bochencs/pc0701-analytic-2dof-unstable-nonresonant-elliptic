@@ -1,0 +1,13 @@
+=== Lean 4.35.0 Check (sh check_lean.sh) ===
+'PolarSuspension.divisor_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolarSuspension.projected_equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolarSuspension.linear_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolarSuspension.newton_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolarSuspension.lift_exponents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolarSuspension.graph_monomial' depends on axioms: [propext, Quot.sound]
+'PolarSuspension.reduced_vector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolarSuspension.nonresonant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolarSuspension.escape_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== Python Verifier (python3 -I -B verify_pc0701.py) ===
+PASS: shear and Newton bounds, 44319 lifted modes, 308356 divisor tests, 81 exact energy-graph tests
